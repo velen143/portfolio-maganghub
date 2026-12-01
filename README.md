@@ -10,16 +10,6 @@ Saya menyusun portofolio ini sebagai dokumentasi proyek dan keterampilan yang re
 
 ---
 
-## 🎯 Tujuan Magang
-
-Saya tertarik untuk mengembangkan kompetensi pada dua bidang berikut:
-
-- **Programmer SIMRS:** Pengembangan dan pemeliharaan aplikasi berbasis web, pengelolaan database, pengujian fungsional aplikasi, serta dokumentasi teknis sistem informasi.
-- **Pengelolaan Sistem Informasi Pendidikan, Penelitian, dan Pelatihan:** Pengelolaan data, pengembangan aplikasi pendukung proses administrasi, pembuatan dashboard dan laporan, serta peningkatan efisiensi alur kerja melalui teknologi informasi.
-
-Saya siap belajar, berkolaborasi dengan tim, dan menerapkan kemampuan teknis untuk mendukung kebutuhan organisasi.
-
----
 
 ## 🛠️ Keterampilan
 
