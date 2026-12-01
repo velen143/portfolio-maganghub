@@ -25,9 +25,9 @@ Saya siap belajar, berkolaborasi dengan tim, dan menerapkan kemampuan teknis unt
 
 | Bidang | Teknologi dan Keterampilan |
 |---|---|
-| Web Development | HTML, CSS, Tailwind CSS, JavaScript |
-| Backend Development | Python, Flask |
-| Database | MySQL, SQL, phpMyAdmin |
+| Web Development | HTML, CSS, Tailwind CSS, JavaScript, ReactJS |
+| Backend Development | Python, Flask, PHP |
+| Database | MySQL, SQL, phpMyAdmin, Supabase, Postgresql |
 | Data Analytics | Python, Pandas, Excel, Data Cleaning, Exploratory Data Analysis |
 | Data Visualization | Power BI, Dashboard, Data Reporting |
 | Tools | Git, GitHub, Google Colab, Visual Studio Code |
@@ -49,13 +49,11 @@ Fokus pengembangan:
 - Pemahaman alur informasi dan proses administrasi rumah sakit.
 - Pengembangan fitur sesuai ruang lingkup prototipe.
 
-> Catatan: Proyek ini merupakan prototipe untuk portofolio, bukan sistem operasional rumah sakit. Gunakan data simulasi, bukan data pasien sebenarnya.
-
-**Repository:** [Lihat proyek di GitHub](https://github.com/velen143/Portfolio)
+**Tampilan:** https://funny-kitsune-4bca24.netlify.app/
 
 ### 2. Website Undangan Jawa
 
-**Teknologi:** HTML, CSS, JavaScript
+**Teknologi:** HTML, CSS, JavaScript, TailwindCSS
 
 Proyek website bertema undangan dengan pendekatan desain yang menyesuaikan kebutuhan tampilan dan pengalaman pengguna.
 
@@ -64,11 +62,11 @@ Fokus pengembangan:
 - Pengaturan tata letak dan elemen visual.
 - Penerapan desain yang responsif sesuai implementasi proyek.
 
-**Repository:** [Lihat portofolio GitHub](https://github.com/velen143/Portfolio)
+**Tampilan:** https://merry-stroopwafel-9b7916.netlify.app/
 
 ### 3. Website Oleh-Oleh
 
-**Teknologi:** HTML, CSS, JavaScript
+**Teknologi:** HTML, CSS, JavaScript, TailwindCSS
 
 Proyek website bertema produk oleh-oleh untuk mengeksplorasi penyajian informasi produk melalui antarmuka web.
 
@@ -77,7 +75,7 @@ Fokus pengembangan:
 - Pengaturan layout dan navigasi.
 - Pengembangan tampilan website yang mudah digunakan.
 
-**Repository:** [Lihat portofolio GitHub](https://github.com/velen143/Portfolio)
+**Repository:** https://resplendent-kashata-14cb52.netlify.app/
 
 ---
 
@@ -94,9 +92,7 @@ Proyek analisis data kualitas udara dengan proses pembersihan data menggunakan S
 - Menganalisis parameter pencemar, kategori kualitas udara, stasiun pemantauan, dan periode pengamatan.
 - Menyajikan hasil analisis dalam dashboard interaktif.
 
-**Dashboard:** [Lihat dashboard](https://statuesque-empanada-b3b35a.netlify.app)
-
-**Repository:** [Lihat kode dan dokumentasi](https://github.com/velen143/Portfolio/tree/main/Air%20Quality%20Analysis)
+**Tampilan:** (https://statuesque-empanada-b3b35a.netlify.app)
 
 ### 5. Netflix Content Analysis
 
@@ -109,9 +105,7 @@ Proyek eksplorasi data untuk memahami distribusi konten Netflix berdasarkan jeni
 - Mengidentifikasi pola dan tren distribusi konten.
 - Menyajikan hasil analisis melalui visualisasi data.
 
-**Dashboard:** [Lihat dashboard](https://merry-tapioca-6abef8.netlify.app/)
-
-**Repository:** [Lihat kode dan dokumentasi](https://github.com/velen143/Portfolio/tree/main/Netflix%20Content%20Analysis)
+**Tampilan:** https://merry-tapioca-6abef8.netlify.app/
 
 ### 6. Analisis Digitalisasi Usaha E-Commerce Indonesia
 
@@ -123,9 +117,8 @@ Proyek analisis data mengenai kanal penjualan dan metode pembayaran pada usaha e
 - Menganalisis informasi kanal penjualan dan metode pembayaran.
 - Menyajikan hasil analisis dalam dashboard untuk membantu memahami pola digitalisasi usaha.
 
-**Dashboard:** [Lihat dashboard](https://capable-moxie-7aaba5.netlify.app/)
+**Tampilan:** https://capable-moxie-7aaba5.netlify.app/
 
-**Repository:** [Lihat kode dan dokumentasi](https://github.com/velen143/Portfolio/tree/main/Digital%20E-commerce%20Analysis)
 
 ---
 
@@ -144,7 +137,7 @@ Proyek tugas akhir berupa aplikasi berbasis web untuk mendeteksi dan mengklasifi
 
 Proyek ini menunjukkan pengalaman dalam mengintegrasikan model machine learning dengan aplikasi berbasis web.
 
-**Repository:** [Lihat portofolio GitHub](https://github.com/velen143/Portfolio)
+**Repository:** https://github.com/velen143/corn-detection
 
 ---
 
@@ -178,12 +171,10 @@ Proyek ini menunjukkan pengalaman dalam mengintegrasikan model machine learning 
 
 Bagian ini digunakan untuk mendokumentasikan publikasi atau karya ilmiah yang relevan dengan bidang informatika.
 
-- **Judul:** [Tambahkan judul publikasi]
-- **Jenis publikasi:** [Jurnal / Prosiding / Karya ilmiah]
-- **Tahun:** [Tambahkan tahun]
-- **Tautan:** [Tambahkan DOI atau tautan publikasi]
-
-*Lengkapi bagian ini jika publikasi sudah tersedia.*
+- **Judul:** Application of Yolov11 for Corn Plant Disease Detection Based on Leaf Images
+- **Jenis publikasi:** Jurnal
+- **Tahun:** 2026
+- **Tautan:** https://jsret.knpub.com/index.php/jrest/article/view/977
 
 ---
 
@@ -200,7 +191,6 @@ Bagian ini digunakan untuk mendokumentasikan publikasi atau karya ilmiah yang re
 
 ## 📬 Kontak
 
-- **GitHub:** [velen143](https://github.com/velen143)
 - **LinkedIn:** [Profil LinkedIn](https://www.linkedin.com/in/velen-shinta-911431259/)
 - **Email:** velenshinta15@gmail.com
 
