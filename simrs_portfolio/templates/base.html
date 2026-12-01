@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}SIMRS | Klinik Sehat{% endblock %}</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{brand:{50:'#eef6ff',100:'#dbeafe',500:'#3b82f6',600:'#2563eb',700:'#1d4ed8',900:'#172554'}}}}}</script>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body class="bg-slate-50 text-slate-800">
+<div class="min-h-screen md:flex">
+<aside class="w-full md:w-64 bg-white border-r border-slate-200 md:min-h-screen md:fixed">
+<div class="px-6 py-6 flex items-center gap-3 border-b border-slate-100"><div class="h-10 w-10 rounded-xl bg-blue-600 text-white grid place-items-center font-bold">S+</div><div><div class="font-bold text-slate-900">SIMRS</div><div class="text-xs text-slate-500">Klinik Sehat Demo</div></div></div>
+<nav class="p-4 flex md:flex-col gap-2 overflow-x-auto">
+{% set nav=[('dashboard','/','Dashboard'),('patients','/patients','Data Pasien'),('registrations','/registrations','Pendaftaran'),('rooms','/rooms','Kamar & Bed'),('billing','/billing','Tagihan & Bayar')] %}
+{% for key,href,label in nav %}<a href="{{ href }}" class="nav-link {% if page==key %}active{% endif %}"><span class="nav-dot"></span>{{ label }}</a>{% endfor %}
+</nav><div class="hidden md:block mx-4 mt-8 rounded-xl bg-blue-50 p-4 text-xs leading-5 text-blue-800">Mode portofolio<br><strong>Data dummy saja</strong><br>Jangan masukkan data pasien nyata.</div>
+</aside>
+<main class="flex-1 md:ml-64 min-w-0"><header class="bg-white border-b border-slate-200 px-5 md:px-8 py-4 flex items-center justify-between"><div><p class="text-xs text-slate-500">Sistem Informasi Manajemen Rumah Sakit</p><h1 class="font-semibold text-slate-900">{% block heading %}Dashboard{% endblock %}</h1></div><div class="flex items-center gap-3"><span class="hidden sm:inline text-sm text-slate-500">Administrator</span><div class="h-9 w-9 rounded-full bg-blue-100 text-blue-700 grid place-items-center font-semibold">A</div></div></header>
+<div class="p-5 md:p-8 max-w-7xl mx-auto">
+{% with messages=get_flashed_messages(with_categories=true) %}{% if messages %}{% for category,message in messages %}<div class="alert alert-{{ category }} mb-4">{{ message }}</div>{% endfor %}{% endif %}{% endwith %}
+{% block content %}{% endblock %}<footer class="mt-10 pt-5 border-t border-slate-200 text-xs text-slate-400 flex flex-wrap justify-between gap-2"><span>© 2026 SIMRS Klinik Sehat — Portfolio Demo</span><span>Flask · Tailwind CSS · MySQL</span></footer>
+</div></main></div></body></html>
